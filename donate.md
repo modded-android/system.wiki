@@ -43,18 +43,11 @@
       <br>
       <code>0x729A7D17d745DA6f1b97f39bEc6f9fa218b39a1D</code>
     </td>
-    <td style="text-align: center; padding: 10px;">
-      <a href="https://zano.org/" target="_blank">
-        <img src="https://raw.githubusercontent.com/modded-android/.github/refs/heads/main/images/zano.png" alt="Zano Logo" style="height: 50px; width: auto; border: 0;">
-      </a>
-      <br>
-      Zano
-      <br>
-      <code>ZxCNiXke6CWXngcVd8A5GaUAcHMEiMjRe8GQEovpTZSaeUmsUwaebKhDuvpWg6GFFVTf7rH8UF9v8HH5GFyRgJ2Q1KRzjBTnK</code>
-    </td>
+ </tr>
 </table>
 
 <table>
+<tr>
 <td style="text-align: center; padding: 10px;">
       <a href="https://dogecoin.com/" target="_blank">
         <img src="https://raw.githubusercontent.com/modded-android/.github/refs/heads/main/images/doge.svg" alt="Dogecoin Logo" style="height: 50px; width: auto; border: 0;">
@@ -73,6 +66,11 @@
       <br>
       <code>HKc31GRgS4LSx4VjcjKTb47eXAzgCKoBoLtuHgEz8dku</code>
     </td>
+  </tr>
+</table>
+
+<table>
+ <tr>
     <td style="text-align: center; padding: 10px;">
       <a href="https://decred.org/" target="_blank">
         <img src="https://raw.githubusercontent.com/modded-android/.github/refs/heads/main/images/decred.svg" alt="Decred Logo" style="height: 50px; width: auto; border: 0;">
@@ -82,5 +80,14 @@
       <br>
       <code>DsVgp7HyF54qpmHTYv93ZhjAjxAoS8qucvN</code>
     </td>
-  </tr>
+     <td style="text-align: center; padding: 10px;">
+      <a href="https://zano.org/" target="_blank">
+        <img src="https://raw.githubusercontent.com/modded-android/.github/refs/heads/main/images/zano.png" alt="Zano Logo" style="height: 50px; width: auto; border: 0;">
+      </a>
+      <br>
+      Zano
+      <br>
+      <code>ZxCNiXke6CWXngcVd8A5GaUAcHMEiMjRe8GQEovpTZSaeUmsUwaebKhDuvpWg6GFFVTf7rH8UF9v8HH5GFyRgJ2Q1KRzjBTnK</code>
+    </td>
+</tr>
 </table>
