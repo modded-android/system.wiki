@@ -23,71 +23,23 @@
   </tr>
 </table>
 
-<table>
+<h2 align="center"> I am building a better crypto currency system, for now you can use this silent payments address to donate BTC</h2>
+
+<table align="center" style="border-collapse: collapse; margin: 0 auto;">
   <tr>
     <td style="text-align: center; padding: 10px;">
-      <a href="https://bitcoin.org/" target="_blank">
-        <img src="https://raw.githubusercontent.com/modded-android/.github/refs/heads/main/images/btc.svg" alt="Bitcoin Logo" style="height: 50px; width: auto; border: 0;">
-      </a>
-      <br>
-      Bitcoin (BTC)
-      <br>
-      <code>bc1q28ept40pz26y8m0j3ej522738g0vtvhrr9dhyl</code>
+    <a href="https://bitcoin.org/" target="_blank">
+     <img
+       src="https://assets.awfixer.com/crypto-logos/btc.svg"
+       alt="Bitcoin (BTC) Logo"
+       style="height: 50px; width: auto; border: 0;">
+     </a>
+     <br>
+     'Bitcoin' (BTC)
+     </br>
+     <code>
+     sp1qq0vfvm84j5a4h62qwhmgktu9pec8zk5nv6yaxy6jemar74ty05ff6q40gt9v47c3dtmrxszumh3633d9ap86rf9rd2w5m2n7kju5w0ccxcz2xxst
+     </code>
     </td>
-    <td style="text-align: center; padding: 10px;">
-      <a href="https://ethereum.org/" target="_blank">
-        <img src="https://raw.githubusercontent.com/modded-android/.github/refs/heads/main/images/eth.svg" alt="Ethereum Logo" style="height: 50px; width: auto; border: 0;">
-      </a>
-      <br>
-      Ethereum (ETH)
-      <br>
-      <code>0x729A7D17d745DA6f1b97f39bEc6f9fa218b39a1D</code>
-    </td>
- </tr>
-</table>
-
-<table>
-<tr>
-<td style="text-align: center; padding: 10px;">
-      <a href="https://dogecoin.com/" target="_blank">
-        <img src="https://raw.githubusercontent.com/modded-android/.github/refs/heads/main/images/doge.svg" alt="Dogecoin Logo" style="height: 50px; width: auto; border: 0;">
-      </a>
-      <br>
-      Dogecoin (DOGE)
-      <br>
-      <code> DRu3cCJKHmriJ1DtZc8wUbW7C8XhzrkVkq</code>
-    </td>
-    <td style="text-align: center; padding: 10px;">
-      <a href="https://solana.com/" target="_blank">
-        <img src="https://raw.githubusercontent.com/modded-android/.github/refs/heads/main/images/solana.svg" alt="Solana Logo" style="height: 50px; width: auto; border: 0;">
-      </a>
-      <br>
-      Solana (SOL)
-      <br>
-      <code>HKc31GRgS4LSx4VjcjKTb47eXAzgCKoBoLtuHgEz8dku</code>
-    </td>
-  </tr>
-</table>
-
-<table>
- <tr>
-    <td style="text-align: center; padding: 10px;">
-      <a href="https://decred.org/" target="_blank">
-        <img src="https://raw.githubusercontent.com/modded-android/.github/refs/heads/main/images/decred.svg" alt="Decred Logo" style="height: 50px; width: auto; border: 0;">
-      </a>
-      <br>
-      Decred
-      <br>
-      <code>DsVgp7HyF54qpmHTYv93ZhjAjxAoS8qucvN</code>
-    </td>
-     <td style="text-align: center; padding: 10px;">
-      <a href="https://zano.org/" target="_blank">
-        <img src="https://raw.githubusercontent.com/modded-android/.github/refs/heads/main/images/zano.png" alt="Zano Logo" style="height: 50px; width: auto; border: 0;">
-      </a>
-      <br>
-      Zano
-      <br>
-      <code>ZxCNiXke6CWXngcVd8A5GaUAcHMEiMjRe8GQEovpTZSaeUmsUwaebKhDuvpWg6GFFVTf7rH8UF9v8HH5GFyRgJ2Q1KRzjBTnK</code>
-    </td>
-</tr>
+   </tr>
 </table>
